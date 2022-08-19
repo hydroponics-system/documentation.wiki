@@ -1,21 +1,53 @@
 ## Table of Contents
 
-1. [UI Cases](#user-interface-web-app)
-2. [API Endpoint Cases](#api-endpoints)
-3. [Database Cases](#database)
-4. [Hardware Cases](#hardware)
+1. [USER INTERFACE](#user-interface)
+2. [API](#api)
+3. [DATABASE](#database)
+4. [HARDWARE](#hardware)
 
-# User Interface (Web App)
+# USER INTERFACE
 
-- Section that will capture the use cases for the ui portion.
+Section that will capture the use cases for the ui portion.
 
-# API Endpoints
+## User
 
-- Section that will capture the use cases for the ui portion.
+- Cases that pertain to a user when on the web app.
 
-# Database
+## System
 
-- Section that will capture the use cases for the ui portion.
+- Cases for a system to document with respect to the web app.
+
+# API
+
+Section that will capture the use cases for the API portion.
+
+## User Endpoints
+
+- Cases dealing with user creation, getting users, deleting, etc...
+
+## System Endpoints
+
+- Cases for creating systems, maintaing, deletting, etc...
+
+## Websocket Subscriptions
+
+- Cases for notifications and data transfer.
+
+## Authentication
+
+- Cases on how a user is to be authenticated.
+
+# DATABASE
+
+Section that will capture the use cases for the ui portion.
+
+## Foreign Keys
+
+- Cases on confirming the keys are correctly set up.
+
+## Bandwith/ Data Maintaining
+
+- Cases on how the database will be affected as more data is stored.
 
 # Hardware
 
