@@ -11,7 +11,9 @@ Section that will capture the use cases for the ui portion.
 
 ## User
 
-- Cases that pertain to a user when on the web app.
+- Login
+
+   <img src="https://user-images.githubusercontent.com/67570772/185639093-eff96477-2a9b-4689-b5eb-3242ee74fe76.png" width="600" height="300">
 
 ## System
 
@@ -27,9 +29,9 @@ Section that will capture the use cases for the API portion.
 
 ## System Endpoints
 
-- Cases for creating systems, maintaing, deletting, etc...
+- Cases for creating systems, maintain, deleting, etc...
 
-## Websocket Subscriptions
+## WebSocket Subscriptions
 
 - Cases for notifications and data transfer.
 
@@ -45,7 +47,7 @@ Section that will capture the use cases for the ui portion.
 
 - Cases on confirming the keys are correctly set up.
 
-## Bandwith/ Data Maintaining
+## Bandwidth/Data Maintaining
 
 - Cases on how the database will be affected as more data is stored.
 
