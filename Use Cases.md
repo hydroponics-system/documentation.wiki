@@ -1,11 +1,22 @@
-\[\[_TOC_\]\]
+## Table of Contents
 
-# Differnt Sidebar
+1. [UI Cases](#user-interface-web-app)
+2. [API Endpoint Cases](#api-endpoints)
+3. [Database Cases](#database)
+4. [Hardware Cases](#hardware)
 
-Notice that this page has a different Sidebar compared the other pages.
+# User Interface (Web App)
 
-This is because I've created `/subfolder/_Sidebar.md`, which is the file currently shown by the Wiki as a Sidebar.
+- Section that will capture the use cases for the ui portion.
 
-Sidebars are per-folder. When the Wiki displays a page contained in a subfolder, it will seek for a `_Sidebar.md` (or other markup extensions) and, if found, use that Sidebar for all Pages within that folder. If the folder doesn't contain any `_Sidebar.*` (`*` = any markdown extension), then it will use the main Wiki Sidebar — or, possibly, the first one encountered in the folders hierarchy.
+# API Endpoints
 
-I haven't yet tested multilevel subfolders nesting, but my guess is that every Sidebar and Footer encountered in the folders that make up the full Page path are loaded by Gollum, and the last one prevails.
+- Section that will capture the use cases for the ui portion.
+
+# Database
+
+- Section that will capture the use cases for the ui portion.
+
+# Hardware
+
+- Section that will capture the use cases for the ui portion.
