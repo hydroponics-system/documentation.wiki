@@ -1,9 +1,9 @@
 ## Table of Contents
 
-1. [USER INTERFACE](#user-interface)
+1. [User Interface (Web App)](#user-interface)
 2. [API](#api)
-3. [DATABASE](#database)
-4. [HARDWARE](#hardware)
+3. [Database](#database)
+4. [Hardware](#hardware)
 
 # USER INTERFACE
 
