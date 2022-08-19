@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Differnt Sidebar
 
 Notice that this page has a different Sidebar compared the other pages.
