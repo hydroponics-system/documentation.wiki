@@ -30,6 +30,13 @@ Section that will capture the use cases for the API portion.
 ## System Endpoints
 
 - Cases for creating systems, maintain, deleting, etc...
+- Registering a system:
+   - Prompts from the physical hydroponic system will ask the user to authenticate (Login)
+   - Then the PiBridge code will make a request to register the system and get a unique uuid for the system.
+   - Once the system is registered it will store the uuid and randomly generated password in a encrypted file called `SYSTEM_CREDENTIALS`
+   - It will then get a new `System` auth token and clear the users token.
+   - Process is complete. A System JWT token is good for 24 hours. If it makes a request and gets an unauthorized, it will re-authenticate and make the 
+     request again.
 
 ## WebSocket Subscriptions
 
