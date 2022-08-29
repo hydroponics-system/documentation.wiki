@@ -1,9 +1,6 @@
 ## Table of Contents
 
 1. [Java Formatter](#user-interface)
-2. [API](#api)
-3. [Database](#database)
-4. [Hardware](#hardware)
 
 # JAVA FORMATTER
 
