@@ -2,11 +2,12 @@
 
 1. [Java Formatter](#user-interface)
 
-# JAVA FORMATTER
+# Java Formatter
 
 This is the default formatter for development with java. This can be imported into either VsCode or Eclipse to format the code to a common standard. It can be downloaded [here](https://github.com/hydroponics-system/documentation/blob/master/java/formatter.xml) from this repo.
 
-### VsCode
+## VsCode
+
 In vscode you have to set the import threshold for static imports. It will also help to set format on save in the settings.json.
 
 ```json
