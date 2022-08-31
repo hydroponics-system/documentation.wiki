@@ -32,11 +32,11 @@ The second way that a branch can be created is by going through github.com.
 
 - The first step is to navigate to the repo that you want to create a branch for. Next, you will want to navigate to the `Code` tab of the repo and click on the box that says the current branch (Default it will say `master`).
 
-&emsp;&emsp;<img src=".images\Development__github-master-branch-box.png" width="300" height="50">
+&emsp;&emsp;<img src="https://user-images.githubusercontent.com/67570772/187789407-e3631b01-3f88-40ce-a067-0e796f2dc85a.png" width="300" height="50">
 
 - Once you have the box open you can click into the input box that says `Find or create a branch...`, type in the branch name and hit create.
 
-&emsp;&emsp;<img src=".images\Development__github-create-branch-box.png" width="300" height="220">
+&emsp;&emsp;<img src="https://user-images.githubusercontent.com/67570772/187789258-021c5dbb-bf0f-439b-97e0-e9f49365575b.png" width="300" height="220">
 
 - Now that your branch is created you can go into your git bash terminal and run the following commands.
 
