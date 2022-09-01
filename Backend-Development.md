@@ -20,4 +20,5 @@ In vscode you have to set the import threshold for static imports. It will also 
     "editor.defaultFormatter": "redhat.java"
   },
   "java.format.settings.url": ".../java-formatter.xml",
+  "java.sources.organizeImports.staticStarThreshold": 1
 ```
