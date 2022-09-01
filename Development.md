@@ -106,7 +106,7 @@ $ git push --force
 
 # Release Versions
 
-In order for easy tracking and rebasing, each repo has versioning when a pull request is merged. This mainly applys to the `Hydro API Microservice` and `Hydro UI` repositories. By default when a pull request is merged with no specification of the version type it should bump, it will do a patch bump by default. When an admin or someone with merge powers merges a PR (Pull Request), then can write the commit message to merge it with. The follow options are how to do version management:
+In order for easy tracking and rebasing, each repo has versioning when a pull request is merged. This mainly applies to the `Hydro API Microservice` and `Hydro UI` repositories. By default when a pull request is merged with no specification of the version type it should bump, it will do a patch bump by default. When an admin or someone with merge powers merges a PR (Pull Request), then can write the commit message to merge it with. The follow options are how to do version management:
 
 ```
 HYDRO-[ticket-number]<[patch | minor | major]>: [description]
